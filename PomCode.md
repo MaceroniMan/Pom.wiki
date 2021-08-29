@@ -28,9 +28,34 @@ An example of the structure is below.
   "1" : [2, "i"], # Values must start with a int, either 1 or 2
   "2" : [1, 8],   # Values that start with a 1 must end with a number
   "3" : [2, 0],   # Values that start with a 2 can end with a string or a number
-  "4" : [1, 8],   
-  "5" : [2, 1],  
+  "4" : [1, 8],   # This is the start of a command
+  "5" : [2, 1],   # This is a parameter for the command
   "6" : [1, 0]    # All PomCode must have a EXIT signal (0) somewhere
 }
 ```
 This example will print "Hi" to the command line. **Note: Remember to remove the comments from the example above.**
+
+# Commands
+There is a small list of commands for PomCode.   
+
+* `0` STOP
+
+* `1` COPY (arg1, location) to (arg2, location)
+
+* `2` SET (arg1, location) as (arg2, char)
+
+* `3` JUMP (arg1, location)
+
+* `4` IF (arg1, location)-(arg2, location) (arg3, int[1, 2, 3, 4, 5, 6]) (arg4, location)-(arg5, location) do JUMP (arg6, location) else JUMP (arg7[optional], location)
+
+* `5` RREAD register answer to (arg1, location)-(arg2, location) on line value
+
+* `6` RSET (arg1, location)-(arg2, location) from memory to (arg3, int[1 or 2]) in register
+
+* `7` MATH (arg1, char[+, -, *, /]) register values 1 and 2
+
+* `8` PRINT char in (arg1, location)
+
+* `9` FLUSH the output buffer
+
+* `10` GET user input and put it (arg1, location) with (arg2, intager) length
