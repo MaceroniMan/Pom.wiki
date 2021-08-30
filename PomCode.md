@@ -13,7 +13,7 @@ The values are 2 length long lists. They are how PomCode assembles what command 
 
 ### First Value
 The first value will always be an int of either `1` or `2`.   
-A value of `1` tells to run the last assembled command as well as start assembling a new command. If it is the first command it skips the *run last command* step.   
+A value of `1` tells to run the last assembled command as well as start assembling a new command. If it is the first command it skips the _run last command_ step.   
 A value of `2` means that it represents a value. If it is after the first command (a value of `1`) then it will be append as a argument.
 
 ### Second Value
@@ -38,24 +38,24 @@ This example will print "Hi" to the command line. **Note: Remember to remove the
 # Commands
 There is a small list of commands for PomCode.   
 
-* `0` STOP
+* `0` **STOP**
 
-* `1` COPY (arg1, location) to (arg2, location)
+* `1` **COPY** `(arg1, location)` to `(arg2, location)`
 
-* `2` SET (arg1, location) as (arg2, char)
+* `2` **SET** `(arg1, location)` as `(arg2, char)`
 
-* `3` JUMP (arg1, location)
+* `3` **JUMP** `(arg1, location)`
 
-* `4` IF (arg1, location)-(arg2, location) (arg3, int[1, 2, 3, 4, 5, 6]) (arg4, location)-(arg5, location) do JUMP (arg6, location) else JUMP (arg7[optional], location)
+* `4` **IF** `(arg1, location)` - `(arg2, location)` `(arg3, int[1, 2, 3, 4, 5, 6])` `(arg4, location)` - `(arg5, location)` do JUMP `(arg6[optional], location)` else JUMP `(arg7, location)`
 
-* `5` RREAD register answer to (arg1, location)-(arg2, location) on line value
+* `5` **RREAD** register answer to `(arg1, location)` - `(arg2, location)` on line value
 
-* `6` RSET (arg1, location)-(arg2, location) from memory to (arg3, int[1 or 2]) in register
+* `6` **RSET** `(arg1, location)` - `(arg2, location)` from memory to `(arg3, int[1 or 2])` in register
 
-* `7` MATH (arg1, char[+, -, *, /]) register values 1 and 2
+* `7` **MATH** `(arg1, char[+, -, *, /])` register values 1 and 2
 
-* `8` PRINT char in (arg1, location)
+* `8` **PRINT** char in `(arg1, location)`
 
-* `9` FLUSH the output buffer
+* `9` **FLUSH** the output buffer
 
-* `10` GET user input and put it (arg1, location) with (arg2, intager) length
+* `10` **GET** user input and put it `(arg1, location)` with `(arg2, int)` length
