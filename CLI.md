@@ -35,3 +35,6 @@ To reset the Shell, use `:res`. This will discard the written code but keep the 
 
 ## Display Help Menu
 To display the CLI help menu, use `pom -h` or `pom --help`.
+
+## Display Version
+To display the current Pom version (version 0.3 onward), use `pom -v` or `pom --version`.
