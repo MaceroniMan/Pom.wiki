@@ -5,7 +5,7 @@ Pom is a small compiled language that compiles to PomScript, a small homemade se
 Pom will never be done and will always be added to. With that in mind, Pom will also break **alot**, so always expect there to be *some* bugs even in the `master` branch.
 
 # Installing
-To install Pom, download the `.zip` file and extract it. Make sure python and pip are both installed.
+To install/update Pom, download the `.zip` file and extract it. Make sure python and pip are both installed.
 1. Open a terminal
 2. Navigate to the folder with the extracted zip
 3. Run `pip install .` or `pip3 install .` on windows
