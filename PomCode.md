@@ -48,7 +48,7 @@ There is a small list of commands for PomCode.
 
 * `4` **IF** `(arg1, location)` - `(arg2, location)` `(arg3, int[1, 2, 3, 4, 5, 6])` `(arg4, location)` - `(arg5, location)` do JUMP `(arg6[optional], location)` else JUMP `(arg7, location)`
 
-* `5` **RREAD** register answer to `(arg1, location)` - `(arg2, location)` on line value
+* `5` **RREAD** register answer to `(arg1, location)` - `(arg2, location)` on line `(arg3[optional], int)`
 
 * `6` **RSET** `(arg1, location)` - `(arg2, location)` from memory to `(arg3, int[1 or 2])` in register
 
