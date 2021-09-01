@@ -40,4 +40,4 @@ To dump the Shell, use `:dmp`. This will compile the contents of the Shell and d
 To display the CLI help menu, use `pom -h` or `pom --help`.
 
 ## Display Version
-To display the current Pom version (version 0.3 onward), use `pom -v` or `pom --version`.
+To display the current Pom version (version [0.3](https://github.com/MaceroniMan/Pom/releases/tag/v0.3) onward), use `pom -v` or `pom --version`.
