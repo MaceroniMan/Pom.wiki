@@ -33,6 +33,9 @@ To exit the Shell, use `:ext`. This will shut down the Shell and discard any cod
 ### Resetting
 To reset the Shell, use `:res`. This will discard the written code but keep the Shell open for use.
 
+### Dumping
+To dump the Shell, use `:dmp`. This will compile the contents of the Shell and dump the compiled PomCode to `shelldump`
+
 ## Display Help Menu
 To display the CLI help menu, use `pom -h` or `pom --help`.
 
