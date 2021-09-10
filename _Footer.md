@@ -1,1 +1,1 @@
-Please note that as Pom is still in **Alpha**, it and the documentation will change very often.
+Pom is now in **Beta**, the written documentation will not change as much, but it will still continue to evolve.
