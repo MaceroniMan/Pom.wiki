@@ -6,7 +6,7 @@ To run a PomCode JSON file (see here), use `pom -pc pomcode.json`. This tells Po
 # Pom Language Commands
 
 ## Compiling a Pom File
-To compile a Pom file (see here), use `pom -c main.poml main`. This tells Pom to compile (-c) `main.poml` and put the compiled script in the file of `main`.  
+To compile a Pom file, use `pom -c main.poml main`. This tells Pom to compile (-c) `main.poml` and put the compiled script in the file of `main`.  
 **Note: The command `pom --compile ect.` does the same thing.**
 
 ## Running a Pom File
@@ -41,3 +41,7 @@ To display the CLI help menu, use `pom -h` or `pom --help`.
 
 ## Display Version
 To display the current Pom version (version [0.3](https://github.com/MaceroniMan/Pom/releases/tag/v0.3) onward), use `pom -v` or `pom --version`.
+
+## Do Examples
+To see all of the example scripts, or copy an example script (version [0.4](https://github.com/MaceroniMan/Pom/releases/tag/v0.4) onward), use `pom -ex` to list all of the example scripts, and then `pom -ex countex` where `countex` is the name of the example file.    
+**Note: The command `pom --example` command does the same thing.**
