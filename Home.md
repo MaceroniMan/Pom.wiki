@@ -8,8 +8,9 @@ Pom will never be done and will always be added to. With that in mind, Pom will 
 To install/update Pom, download the `.zip` file and extract it. Make sure python and pip are both installed.
 1. Open a terminal
 2. Navigate to the folder with the extracted zip
-3. Run `pip install .` or `pip3 install .` on windows
-4. Then run `python install.py` or `python3 install.py` on windows
+3. Then run `python install.py` or `python3 install.py` on windows
+
+**Note**: To install a version before [0.6](https://github.com/MaceroniMan/Pom/releases/tag/v0.6), you must run `pip install .` or `pip3 install .` *before* step 3
 
 # Running
 After installing Pom, use `pom arg1, arg2, ect.` to run Pom from anywhere.
