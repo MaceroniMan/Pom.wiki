@@ -45,12 +45,3 @@ To display the current Pom version (version [0.3](https://github.com/MaceroniMan
 ## List/Copy Examples
 To see all of the example scripts, or copy an example script (version [0.4](https://github.com/MaceroniMan/Pom/releases/tag/v0.4) onward), use `pom -ex` to list all of the example scripts, and then `pom -ex countex` where `countex` is the name of the example file.    
 **Note: The command `pom --example` command does the same thing.**
-
-# Pom Simple
-Pom simple is an easy way to compile and run a `.poml` file. It is only available through the `.bat` or `.sh` file, so calling pom by itself will not work.
-
-## Run
-To compile and run a `.poml` file, use `pom sr main.poml`. This will compile and run `main.poml`.
-
-## Help
-To see the Pom Simple Command line help menu, use `pom sh`.
