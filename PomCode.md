@@ -59,3 +59,5 @@ There is a small list of commands for PomCode.
 * `9` **FLUSH** the output buffer
 
 * `10` **GET** user input and put it `(arg1, location)` with `(arg2, int)` length
+
+* `11` **TYPE** change `(arg1, location)` type to the type of `(arg2, int[1-string or 2-int])`
