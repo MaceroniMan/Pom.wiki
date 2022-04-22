@@ -12,7 +12,7 @@ To install/update Pom, download the `.zip` file and extract it. Make sure python
 
 **Note**: To install a version before [0.6](https://github.com/MaceroniMan/Pom/releases/tag/v0.6), you must run `pip install .` or `pip3 install .` *before* step 3
 
-An alternate option to install Pom is to just download and run the `simpleinstall.py`. This will (provided it has internet) download and install all the current Pom files, and so it can also function as an updater.
+**Note**: An alternate option to install Pom is to just download and run the `simpleinstall.py`. This will (provided it has internet) download and install all the current Pom files, and so it can also function as an updater.
 
 # Running
 After installing Pom, use `pom arg1, arg2, ect.` to run Pom from anywhere.
