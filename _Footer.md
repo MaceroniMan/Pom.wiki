@@ -1,1 +1,1 @@
-Pom is now in **Beta**, the written documentation will not change as much, but it will still continue to evolve.
+Pom is now 🎉**Stable**🎉 the written documentation will be most likely only be added to from here on in.
