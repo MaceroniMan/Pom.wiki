@@ -28,20 +28,16 @@ Pom has a simple shell to write a Pom script and then run it right from the comm
 To run the code that has been written, use `:run`. This will tell the Shell to run the written code through the compiler, and then execute the PomCode.
 
 ### Exiting
-To exit the Shell, use `:ext`. This will shut down the Shell and discard any code that has been written.
-
-### Resetting
-To reset the Shell, use `:res`. This will discard the written code but keep the Shell open for use.
-
-### Dumping
-To dump the Shell, use `:dmp`. This will compile the contents of the Shell and dump the compiled PomCode to `shelldump`
+To exit the Shell, use `:ext` or `Ctrl+D`. This will shut down the Shell and discard any code that has been written.
 
 ## Display Help Menu
 To display the CLI help menu, use `pom -h` or `pom --help`.
 
 ## Display Version
-To display the current Pom version (version [0.3](https://github.com/MaceroniMan/Pom/releases/tag/v0.3) onward), use `pom -v` or `pom --version`.
+To display the current Pom version (version [0.3](https://github.com/MaceroniMan/Pom/releases/tag/v0.3) onward), use `pom -v` or `pom --version`. Use the `-vb` or `--verbose` argument to get more version details (version [1.6](https://github.com/MaceroniMan/Pom/releases/tag/v1.6) onward).
 
-## List/Copy Examples
-To see all of the example scripts, or copy an example script (version [0.4](https://github.com/MaceroniMan/Pom/releases/tag/v0.4) onward), use `pom -ex` to list all of the example scripts, and then `pom -ex countex` where `countex` is the name of the example file.    
-**Note: The command `pom --example` command does the same thing.**
+## Unparse File
+To view the JSON of a pom binary file (version [1.5](https://github.com/MaceroniMan/Pom/releases/tag/v1.5) onward), use `-up main` or `--unparse main` to turn the binary `main` file into another file that contains the easier to read JSON format of the same file. To enable pretty printing of the output file 
+use `-vb` or `--verbose`.
+
+**Note: This output JSON can be used with the PomCode commands.**
